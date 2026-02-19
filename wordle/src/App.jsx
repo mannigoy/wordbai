@@ -196,9 +196,9 @@ export default function App() {
       <div className="wordle-container">
         <div className="header">
           {/* <h1>Reactdle</h1> */}
-          <span style={{ color: 'red', fontSize: '0.8rem', fontWeight: 'bold' }}>
+          {/* <span style={{ color: 'red', fontSize: '0.8rem', fontWeight: 'bold' }}>
             Answer: {solution}
-          </span> 
+          </span>  */}
           {/* <button className="theme-toggle" onClick={toggleTheme}>
             {theme === 'light' ? '🌙 Dark' : '☀️ Light'}
           </button> */}
