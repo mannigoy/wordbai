@@ -7,7 +7,7 @@
     "bagan", "bagat", "bagay", "bagis", "bagon", "bagra", "bagta", "bagti", "bagyo", "bahad",
     "bahal", "bahin", "bahis", "bahit", "bahiw", "bahog", "bahon", "bakak", "bakal", "bakas",
     "bakat", "bakid", "bakil", "bakli", "bakod", "bakos", "bakun", "bakus", "balad", "balag",
-    "balal", "balan", "balas", "balat", "balay", "balda", "baldi", "baldo", "balgi", "balha",
+        "balan", "balas", "balat", "balay", "balda", "baldi", "baldo", "balgi", "balha",
     "balig", "balik", "balit", "baliw", "balon", "balos", "balot", "baloy", "balsa", "balud",
     "balun", "balus", "balut", "banag", "banal", "banas", "banat", "banaw", "banay", "banda",
     "bandi", "bando", "banha", "banig", "banil", "banit", "banni", "banos", "banoy", "bansa",
@@ -28,7 +28,7 @@
     "gamay", "gamit", "gamot", "gamoy", "gamud", "gamus", "gamut", "ganal", "ganas", "ganat",
     "ganay", "ganid", "ganit", "ganod", "ganos", "ganot", "gansa", "ganti", "gants", "ganwa",
     "ganya", "gapas", "gapos", "garat", "garay", "garbo", "garit", "garon", "gasat", "gasaw",
-    "gasik", "gasil", "gasit", "gasod", "gasol", "gasoy", "gasta", "gasto", "gatal", "gatid",
+    "gasik", "gasil", "gasit", "gasod", "gasol", "gasoy", "gasto", "gatal", "gatid",
     "gatil", "gatin", "gatos", "gatub", "gatul", "gatus", "gawad", "gawag", "gawan", "gawas",
     "gaway", "gawid", "gawis", "gayad", "gayag", "gayan", "gayat", "gayod", "gayon", "tanom",
     "gilak", "ginhu", "ginit", "gipan", "gipit", "giray", "gisan", "gitas", "giyos", "gubot",
@@ -44,7 +44,7 @@
     "hamis", "hamit", "hamod", "hamog", "hamol", "hamon", "hamos", "hamot", "hampa", "hamub",
     "hamug", "hamuk", "hamul", "hamus", "hamut", "hanag", "hanal", "hanas", "hanat", "hanaw",
     "hanay", "handa", "handi", "hanid", "hanig", "hanil", "hanip", "hanis", "hanit", "hanod",
-    "hanog", "hanon", "hanos", "hanot", "hansa", "hansi", "hanta", "hanti", "hantu", "hanwa",
+    "hinog", "hanon", "hanos", "hanot", "hansa", "hansi", "hanta", "hanti", "hantu", "hanwa",
     "hanya", "hanyo", "haras", "hayag", "hayas", "hayon", "hibag", "hibal", "hibas", "hibat",
     "hibay", "hibik", "hibil", "hibos", "hibot", "hidla", "higad", "higal", "higas", "higat",
     "higaw", "higay", "higid", "higis", "higit", "higon", "higop", "higos", "higot", "hilad",
@@ -58,6 +58,41 @@
     "hulis", "hulog", "hulos", "hulot", "humag", "humay", "humok", "hunas", "hunat", "hunta",
     "husto", "huwad", "huwam", "huwas", "idlas", "idlot", "igsuo", "ihaon", "ihaya", "ihapa",
     "ihata", "ilado", "ilhan", "ilhas", "ilong", "inday", "isaka", "isala", "isoga", "basin",
-    "gwapo", "gwapa", "humba", "lumay", "lamas", "ampao", "bikog", "kawat"
+    "gwapo", "gwapa", "humba", "lumay", "lamas", "ampao", "bikog", "kawat", "hamog", "punda",
+    "kapoy", "sayaw", "sayal", "kahoy", "kalam", "kalas", "kalbo", "kalit", "kamot", "kanas",
+    "kanto", "kapoy", "kasal", "kasay", "katas", "kawat", "kawil", "kibaw", "kilid", "kilos",
+    "kinsa", "kipot", "kural", "kurat", "kutob", "kutoy", "kuwog", "kuwot", "kuyaw", "kuyog",
+    "labay","laban","labaw","lagay","lagot","lamok","lapad","lapas","lapok","lasay",
+"latag","lawas","layas","libog","lihok","likay","limot","linaw","lingo","lipay",
+"lisod","litok","lubog","lugay","lugod","luhod","lukop","lupad","lusot","lutaw",
+"lutok","luwas",
+
+"maayo","mabao","maday","magot","mahog","maina","malis","mamat","mando","manok",
+"mapaw","marag","masay","matag","matod","mauga","mayad","mibaw","milag","mitoo",
+"muagi","mugna","mundo","mutaw","mutya",
+
+"nabal","naday","nahot","nalot","nanga","napaw","nasay","natay","nauga","niagi",
+"nikay","nilam","ninyo","niuli","nugas","nuhot","numan","nutok","nuyog",
+
+"paagi","paaka","paayo","pabaw","paday","pagas","pagut","pahim","pakig","palad",
+"palas","palit","pamin","panaw","panit","paray","parot","pasay","patag","patay",
+"pikas","pilay","pilon","pisan","pitik","pohon","pugad","pugas","puhon","pukaw",
+"pundo","punla","punto","puros","pusil","putaw","putol","putos",
+
+"rabaw","ratol","ribot","ringi","rotan","ruina","rumba","rumor","rural",
+
+"sabad","sabay","saging","salog","salot","sampu","sanga","sapon","sapot","sarsa",
+"saway","sibat","sigeg","silag","silot","simod","sinaw","singa","sipon","sirad",
+"sogod","sugot","sukod","sulod","sulog","supot","surat","suyod","suwag",
+
+"tabok","tabon","tagay","tagbo","tagna","takna","takos","talay","talud","tamod",
+"tanaw","tango","tapad","tapok","tarog","tatlo","tawag","tawas","tawon","tiilx",
+"tikas","tinda","tinis","tinud","tubig","tudlo","tuhod","tukar","tukod","tulog",
+"tuman","tunga","tunol","tupad","tupok","tuwad","tuwid",
+
+"ubang","ulahi","ulian","ulong","umang","unhan","unlan","untat","untol","usapa",
+"usisa","uswag","utlan","utong","utwas",
+
+"wagas","walis","walay","warta","wasak","wasto","wisik"
     
   ]
